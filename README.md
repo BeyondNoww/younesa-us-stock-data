@@ -170,7 +170,7 @@ Endpoint reference: https://younesa.com/docs/integrations/rest-api
 
 | Plan | Price | Requests | Allowed use |
 |---|---|---|---|
-| Free | $0 | 50 a day | Personal |
+| Free | $0 | 500 a month | Personal |
 | Starter | $15 a month | 3,000 a month | Internal |
 | Launch | $35 a month | 25,000 a month | One product that displays the data |
 | Scale | $99 a month | 100,000 a month | Three products |
