@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "younesa"
+version = "0.1.0"
+description = "Python client for Younesa: US SEC EDGAR filings, XBRL financial statements, point-in-time restatements, ratios, screener, ownership filings, daily prices, macro series and GPU rental prices"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Younesa" }]
+keywords = ["sec", "edgar", "xbrl", "us stocks", "10-k", "10-q", "point-in-time", "financial statements", "api"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Typing :: Typed",
+]
+dependencies = ["requests>=2.25"]
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.3"]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://younesa.com"
+Documentation = "https://younesa.com/docs/integrations/rest-api/"
+Repository = "https://github.com/BeyondNoww/younesa-us-stock-data"
+Pricing = "https://younesa.com/pricing/"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/younesa"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/younesa", "tests", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
