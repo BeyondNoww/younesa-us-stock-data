@@ -1,5 +1,7 @@
 # US stock market data MCP server (SEC EDGAR filings)
 
+[![Younesa MCP connector](https://glama.ai/mcp/connectors/com.younesa/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.younesa/mcp)
+
 **Younesa is a hosted MCP server and REST API for US company data.** It gives Claude, ChatGPT, Cursor, Claude Code, Windsurf and other MCP clients 25 read-only tools: financial statements as reported, ratios, filings with their text, segments, debt maturities, insider trades (Forms 3, 4, 5 and 144), holders above 5% (13D and 13G), 13F manager holdings, ETF and fund holdings (N-PORT), daily prices, returns, valuations, screens, US economic series and GPU rental prices. Every result carries its source filing and period. It returns evidence, never a buy or sell call.
 
 You do not need a Bloomberg seat or a data-terminal subscription. Add the URL to your client, sign in once, and you are on the free plan.
@@ -165,6 +167,18 @@ curl -H "Authorization: Bearer $YOUNESA_API_KEY" \
 ```
 
 Endpoint reference: https://younesa.com/docs/integrations/rest-api
+
+## Python client and MCP CLI
+
+This repository also ships two small MIT-licensed Python packages (ready for PyPI):
+
+- [`python/`](python/) (`younesa`): REST client wrapping all 25 `/v1` endpoints on `https://mcp.younesa.com/v1`, plus `SandboxClient` for the zero-auth 25-company sandbox at `https://younesa.com/api/sandbox`.
+- [`mcp-package/`](mcp-package/) (`younesa-mcp`): stdlib-only CLI (`config`, `check`, `tools`, `proxy`) and stdio-to-Streamable-HTTP bridge for `https://mcp.younesa.com/mcp` (and `--sandbox` for `https://younesa.com/mcp/`).
+
+```bash
+pip install younesa       # REST client (+ SandboxClient)
+pip install younesa-mcp   # CLI snippets, check/tools, and stdio proxy
+```
 
 ## Plans
 
