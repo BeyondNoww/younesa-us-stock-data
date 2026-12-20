@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "service": "Younesa",
+  "registered_tool_count": 25,
+  "all_read_only": true,
+  "tools": [
+    {
+      "name": "lookup_company",
+      "title": "Find a US company",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "list_filings",
+      "title": "List SEC filings",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_financial_statement",
+      "title": "Income, balance sheet, cash flow",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_reported_facts",
+      "title": "One reported figure over time",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "list_earnings_filings",
+      "title": "Earnings announcements filed",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "list_ipo_filings",
+      "title": "IPO filings",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_debt_maturities",
+      "title": "Debt due by year",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_financial_ratios",
+      "title": "Financial ratios over time",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "screen_companies",
+      "title": "Filter companies by figures",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "search_economic_series",
+      "title": "Find US economic series",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_economic_data",
+      "title": "US economic data over time",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_gpu_rental_prices",
+      "title": "GPU rental prices",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_insider_trades",
+      "title": "Insider trades (Forms 3, 4, 5)",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_planned_insider_sales",
+      "title": "Planned insider sales (Form 144)",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_large_shareholders",
+      "title": "Holders above 5% (13D, 13G)",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_institutional_holdings",
+      "title": "Fund managers' holdings (13F)",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_fund_holdings",
+      "title": "ETF and fund holdings (N-PORT)",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_segments",
+      "title": "Segments, products, countries",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_printed_statement",
+      "title": "A statement as printed",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_filing_section",
+      "title": "Read a filing's text",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_price_history",
+      "title": "Daily stock prices",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_corporate_actions",
+      "title": "Stock splits and dividends",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_price_returns",
+      "title": "Returns, volatility, technicals",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_valuation",
+      "title": "Market cap and valuation multiples",
+      "read_only": true,
+      "destructive": false
+    },
+    {
+      "name": "get_valuation_history",
+      "title": "Valuation multiples over time",
+      "read_only": true,
+      "destructive": false
+    }
+  ]
+}

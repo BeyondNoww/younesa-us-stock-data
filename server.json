@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.younesa/mcp",
+  "title": "Younesa: US Stock Data from SEC Filings",
+  "description": "US company data from SEC filings: statements, filings, insiders, 13F. Sourced, never a verdict.",
+  "websiteUrl": "https://younesa.com",
+  "repository": {
+    "url": "https://github.com/BeyondNoww/younesa-us-stock-data",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.younesa.com/mcp"
+    }
+  ]
+}

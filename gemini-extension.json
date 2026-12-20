@@ -1,0 +1,11 @@
+{
+  "name": "younesa",
+  "version": "1.0.0",
+  "description": "US company data from SEC filings: statements as reported, filings and their text, ratios, insider trades, 13F holdings, daily prices, valuations, macro series. Each result carries its source. Sign in once with OAuth.",
+  "mcpServers": {
+    "younesa": {
+      "httpUrl": "https://mcp.younesa.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
